@@ -1,0 +1,80 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da aplicação */
+body {
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(135deg, #020617, #0f172a);
+    font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #f1f5f9;
+    overflow: hidden;
+}
+
+/* Container raiz do React */
+#root {
+    width: 100%;
+    height: 100%;
+}
+
+/* Estrutura principal do App */
+.app-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+
+/* Animação suave entre Join e Chat */
+.fade-enter {
+    opacity: 0;
+    transform: scale(0.96);
+}
+
+.fade-enter-active {
+    opacity: 1;
+    transform: scale(1);
+    transition: all 0.3s ease;
+}
+
+.fade-exit {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.fade-exit-active {
+    opacity: 0;
+    transform: scale(0.96);
+    transition: all 0.3s ease;
+}
+
+/* Scrollbar global */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+/* Utilidades (caso queira usar) */
+.center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hidden {
+    display: none;
+}
